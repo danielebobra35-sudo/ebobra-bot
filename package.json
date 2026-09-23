@@ -1,0 +1,15 @@
+{
+  "name": "ebobra-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "EBOBRA - free AI WhatsApp bot with chat, image generation, and therapist mode",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
